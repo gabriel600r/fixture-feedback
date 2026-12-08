@@ -121,7 +121,7 @@ Bir spor verisi sağlayıcısından geliyor. Bazen bir golün ya da golcünün a
 
 ## Gizlilik
 
-Uygulama **hesap ya da kayıt istemez**. Seçtiklerin (favori takımlar, ligler, bildirimler) bir sunucuda değil, telefonunda saklanır. Kahve satın alma işlemini Google Play yürütür; kart bilgilerini görmeyiz ve saklamayız. Reklamları Google AdMob sunar ve onları seçmek için telefonunun reklam kimliğini kullanabilir; Avrupa'da ve Birleşik Krallık'ta uygulama önce iznini ister. PRO ile hiçbir reklam istenmez.
+Uygulama **hesap ya da kayıt istemez**. Seçtiklerin (favori takımlar, ligler, bildirimler) bir sunucuda değil, telefonunda saklanır. Kahve satın alma işlemini Google Play yürütür; kart bilgilerini görmeyiz ve saklamayız. Reklamları Google AdMob sunar ve onları seçmek için telefonunun reklam kimliğini kullanabilir; Avrupa'da ve Birleşik Krallık'ta uygulama önce iznini ister. PRO ile hiçbir reklam istenmez. Maç sayfası, stadı stadın koordinatlarıyla çizilen sabit bir Google Maps haritasında gösterir: uygulama konumunu kullanmaz ve bu izni istemez. Çalışabilmek için Google Maps SDK'sı, Google'ın gizlilik politikası kapsamında telefonunun modelini ve işletim sistemini, IP adresini, SDK'ya ait bir kimliği ve kendi kodundaki hata verilerini Google'a gönderir.
 
 ---
 

@@ -149,7 +149,7 @@ Arrivano da un fornitore di dati sportivi. A volte ci mette un po' a confermare 
 
 ## Privacy
 
-L'app **non chiede account né registrazione**. Quello che scegli (squadre del cuore, campionati, avvisi) resta salvato sul tuo telefono, non su un server. L'acquisto del caffè lo gestisce Google Play; noi non vediamo né conserviamo i dati della tua carta. Gli annunci li fornisce Google AdMob, che può usare l'ID pubblicità del tuo telefono per sceglierli; in Europa e nel Regno Unito l'app ti chiede prima il consenso. Con PRO non viene richiesto nessun annuncio.
+L'app **non chiede account né registrazione**. Quello che scegli (squadre del cuore, campionati, avvisi) resta salvato sul tuo telefono, non su un server. L'acquisto del caffè lo gestisce Google Play; noi non vediamo né conserviamo i dati della tua carta. Gli annunci li fornisce Google AdMob, che può usare l'ID pubblicità del tuo telefono per sceglierli; in Europa e nel Regno Unito l'app ti chiede prima il consenso. Con PRO non viene richiesto nessun annuncio. La scheda della partita mostra lo stadio su una mappa fissa di Google Maps, disegnata con le coordinate dello stadio: l'app non usa la tua posizione né chiede quel permesso. Per funzionare, l'SDK di Google Maps invia a Google il modello e il sistema del telefono, l'indirizzo IP, un identificativo proprio dell'SDK e gli errori del suo codice, secondo l'informativa sulla privacy di Google.
 
 ---
 

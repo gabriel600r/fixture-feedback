@@ -121,7 +121,7 @@ Ze komen van een leverancier van sportdata. Soms duurt het even voordat een doel
 
 ## Privacy
 
-De app vraagt **geen account en geen registratie**. Wat je kiest (favoriete teams, competities, meldingen) blijft op je telefoon, niet op een server. De aankoop van de koffie loopt via Google Play; wij zien en bewaren geen kaartgegevens. De advertenties komen van Google AdMob, dat de advertentie-ID van je telefoon kan gebruiken om ze te kiezen; in Europa en het Verenigd Koninkrijk vraagt de app eerst je toestemming. Met PRO wordt er geen enkele advertentie opgevraagd.
+De app vraagt **geen account en geen registratie**. Wat je kiest (favoriete teams, competities, meldingen) blijft op je telefoon, niet op een server. De aankoop van de koffie loopt via Google Play; wij zien en bewaren geen kaartgegevens. De advertenties komen van Google AdMob, dat de advertentie-ID van je telefoon kan gebruiken om ze te kiezen; in Europa en het Verenigd Koninkrijk vraagt de app eerst je toestemming. Met PRO wordt er geen enkele advertentie opgevraagd. Het wedstrijdscherm toont het stadion op een vaste kaart van Google Maps, getekend met de coördinaten van het stadion: de app gebruikt je locatie niet en vraagt die toestemming ook niet. Om te werken stuurt de Google Maps-SDK naar Google het model en het besturingssysteem van je telefoon, het IP-adres, een eigen ID van de SDK en foutgegevens uit zijn code, volgens het privacybeleid van Google.
 
 ---
 

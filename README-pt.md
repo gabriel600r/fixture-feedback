@@ -149,7 +149,7 @@ Vêm de um provedor de dados esportivos. Às vezes ele demora a confirmar um gol
 
 ## Privacidade
 
-O app **não pede conta nem cadastro**. O que você escolhe (times favoritos, ligas, avisos) fica guardado no seu celular, não em um servidor. A compra do café é feita pela Google Play; nós não vemos nem guardamos dados do seu cartão. Os anúncios são servidos pelo Google AdMob, que pode usar o ID de publicidade do seu celular para escolhê-los; na Europa e no Reino Unido o app pede seu consentimento antes. Com o PRO, nenhum anúncio é solicitado.
+O app **não pede conta nem cadastro**. O que você escolhe (times favoritos, ligas, avisos) fica guardado no seu celular, não em um servidor. A compra do café é feita pela Google Play; nós não vemos nem guardamos dados do seu cartão. Os anúncios são servidos pelo Google AdMob, que pode usar o ID de publicidade do seu celular para escolhê-los; na Europa e no Reino Unido o app pede seu consentimento antes. Com o PRO, nenhum anúncio é solicitado. A ficha da partida mostra o estádio em um mapa fixo do Google Maps, desenhado com as coordenadas do estádio: o app não usa sua localização nem pede essa permissão. Para funcionar, o SDK do Google Maps envia ao Google o modelo e o sistema do celular, o endereço IP, um identificador próprio do SDK e os erros do seu código, conforme a política de privacidade do Google.
 
 ---
 

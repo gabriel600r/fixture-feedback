@@ -149,7 +149,7 @@ Vienen de un proveedor de datos deportivos. A veces tarda en confirmar un gol o 
 
 ## Privacidad
 
-La app **no pide cuenta ni registro**. Lo que elegís (equipos favoritos, ligas, avisos) queda guardado en tu teléfono, no en un servidor. La compra del café la maneja Google Play; nosotros no vemos ni guardamos datos de tu tarjeta. Los anuncios los sirve Google AdMob, que puede usar el identificador de publicidad de tu teléfono para elegirlos; en Europa y el Reino Unido la app te pide permiso antes. Con PRO no se pide ningún anuncio.
+La app **no pide cuenta ni registro**. Lo que elegís (equipos favoritos, ligas, avisos) queda guardado en tu teléfono, no en un servidor. La compra del café la maneja Google Play; nosotros no vemos ni guardamos datos de tu tarjeta. Los anuncios los sirve Google AdMob, que puede usar el identificador de publicidad de tu teléfono para elegirlos; en Europa y el Reino Unido la app te pide permiso antes. Con PRO no se pide ningún anuncio. La ficha del partido muestra el estadio en un mapa fijo de Google Maps, dibujado con las coordenadas del estadio: la app no usa tu ubicación ni pide ese permiso. Para funcionar, el SDK de Google Maps le manda a Google el modelo y el sistema del teléfono, la dirección IP, un identificador propio del SDK y los errores de su código, según la política de privacidad de Google.
 
 ---
 

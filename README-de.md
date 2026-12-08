@@ -119,7 +119,7 @@ Sie kommen von einem Sportdatenanbieter. Manchmal dauert es, bis ein Tor oder de
 
 ## Datenschutz
 
-Die App verlangt **kein Konto und keine Registrierung**. Was du auswählst (Lieblingsteams, Ligen, Benachrichtigungen), bleibt auf deinem Handy, nicht auf einem Server. Den Kauf des Kaffees wickelt Google Play ab; wir sehen und speichern keine Kartendaten. Die Werbung kommt von Google AdMob, das zur Auswahl der Anzeigen die Werbe-ID deines Handys nutzen kann; in Europa und im Vereinigten Königreich fragt die App vorher nach deiner Zustimmung. Mit PRO wird gar keine Werbung angefordert.
+Die App verlangt **kein Konto und keine Registrierung**. Was du auswählst (Lieblingsteams, Ligen, Benachrichtigungen), bleibt auf deinem Handy, nicht auf einem Server. Den Kauf des Kaffees wickelt Google Play ab; wir sehen und speichern keine Kartendaten. Die Werbung kommt von Google AdMob, das zur Auswahl der Anzeigen die Werbe-ID deines Handys nutzen kann; in Europa und im Vereinigten Königreich fragt die App vorher nach deiner Zustimmung. Mit PRO wird gar keine Werbung angefordert. Die Spielansicht zeigt das Stadion auf einer festen Google-Maps-Karte, gezeichnet aus den Koordinaten des Stadions: Die App nutzt deinen Standort nicht und fragt auch nicht nach dieser Berechtigung. Damit sie funktioniert, sendet das Google-Maps-SDK an Google das Modell und das Betriebssystem deines Handys, die IP-Adresse, eine eigene Kennung des SDK und Fehlerdaten aus seinem Code, gemäß der Datenschutzerklärung von Google.
 
 ---
 

@@ -149,7 +149,7 @@ It comes from a sports data provider. Sometimes it takes a while to confirm a go
 
 ## Privacy
 
-The app **asks for no account and no sign-up**. What you choose (favourite teams, leagues, alerts) is stored on your phone, not on a server. The coffee purchase is handled by Google Play; we neither see nor store your card details. Ads are served by Google AdMob, which may use your phone's advertising ID to choose them; in Europe and the UK the app asks for your consent first. With PRO, no ads are requested at all.
+The app **asks for no account and no sign-up**. What you choose (favourite teams, leagues, alerts) is stored on your phone, not on a server. The coffee purchase is handled by Google Play; we neither see nor store your card details. Ads are served by Google AdMob, which may use your phone's advertising ID to choose them; in Europe and the UK the app asks for your consent first. With PRO, no ads are requested at all. The match sheet shows the stadium on a still Google Maps map, drawn from the stadium's coordinates: the app doesn't use your location or ask for that permission. To work, the Google Maps SDK sends Google your phone's model and operating system, the IP address, a pseudonymous SDK identifier and crash data from its own code, under Google's privacy policy.
 
 ---
 

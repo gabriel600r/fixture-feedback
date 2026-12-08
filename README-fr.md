@@ -149,7 +149,7 @@ Elles viennent d'un fournisseur de données sportives. Il met parfois du temps �
 
 ## Confidentialité
 
-L'appli **ne demande ni compte ni inscription**. Ce que vous choisissez (équipes favorites, championnats, alertes) est enregistré sur votre téléphone, pas sur un serveur. L'achat du café est géré par Google Play ; nous ne voyons ni ne conservons les données de votre carte. Les publicités sont fournies par Google AdMob, qui peut utiliser l'identifiant publicitaire de votre téléphone pour les choisir ; en Europe et au Royaume-Uni, l'appli vous demande d'abord votre consentement. Avec PRO, aucune publicité n'est demandée.
+L'appli **ne demande ni compte ni inscription**. Ce que vous choisissez (équipes favorites, championnats, alertes) est enregistré sur votre téléphone, pas sur un serveur. L'achat du café est géré par Google Play ; nous ne voyons ni ne conservons les données de votre carte. Les publicités sont fournies par Google AdMob, qui peut utiliser l'identifiant publicitaire de votre téléphone pour les choisir ; en Europe et au Royaume-Uni, l'appli vous demande d'abord votre consentement. Avec PRO, aucune publicité n'est demandée. La fiche du match montre le stade sur une carte fixe Google Maps, dessinée avec les coordonnées du stade : l'appli n'utilise pas votre position et ne demande pas cette autorisation. Pour fonctionner, le SDK Google Maps envoie à Google le modèle et le système de votre téléphone, l'adresse IP, un identifiant propre au SDK et les erreurs de son code, selon les règles de confidentialité de Google.
 
 ---
 
