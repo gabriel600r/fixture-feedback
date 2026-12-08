@@ -6,6 +6,32 @@ Algunas cosas —las ligas nuevas, sobre todo— llegan sin que tengas que
 actualizar: van del lado del servidor y aparecen solas. Esas están anotadas con
 la fecha, sin número de versión.
 
+## 1.9.129 — 7 de diciembre de 2026
+
+🏟️ **El estadio, en la ficha.** En la ficha del partido, el estadio tiene su
+propia tarjeta: la vista desde el satélite, la ciudad, el año de inauguración y
+la capacidad, cuando se saben. Con «Abrir mapa» lo ves en Google Maps.
+
+⏰ **Avisos al día, aunque no abras la app.** Si a un partido que seguís le
+cambian el día o la hora, su aviso ahora se corrige solo, aunque no entres a la
+app.
+
+📊 **El promedio, en la tabla del descenso.** En Colombia, Paraguay y la Liga
+Profesional, la tabla de Promedios ahora muestra el promedio de cada equipo:
+los puntos por partido jugado, que es lo que la ordena y define quién
+desciende.
+
+- Arreglos menores.
+
+## Fin de noviembre de 2026 — sin actualizar
+
+🌎 **Ocho competencias más: ya son 42.**
+
+- 21 de noviembre: la Série B de Brasil, la Copa del Rey, la FA Cup y Uruguay,
+  con la Copa AUF y la Copa de la Liga AUF.
+- 22 de noviembre: el Torneo Federal A.
+- 29 de noviembre: la Primeira Liga de Portugal.
+
 ## 1.9.128 — 18 de noviembre de 2026
 
 🔔 **El aviso sigue al partido.** Si a un partido que seguís le cambian el día
